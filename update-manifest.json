@@ -1,8 +1,8 @@
 {
-  "latest_version_code": 135,
-  "latest_version_name": "1.3.5",
-  "download_url": "https://github.com/elevenratscommunity/eleventune-status/releases/download/apk-v1.3.5/ElevenTune-v1.3.5-release.apk",
-  "changelog": "Adds a post-operation interstitial for non-supporters while keeping the result banner and all core tools offline.",
+  "latest_version_code": 136,
+  "latest_version_name": "1.3.6",
+  "download_url": "https://github.com/elevenratscommunity/eleventune-status/releases/download/apk-v1.3.6/ElevenTune-v1.3.6-release.apk",
+  "changelog": "Dismissible SUP-aware banner across main screens, full-card Video to Audio tap, header Bug/Feedback button, Media3 Transformer fallback for start-of-video trims, and a dark minimalist refresh.",
   "notice_title": "",
   "notice_message": "",
   "force_update": false
